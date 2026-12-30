@@ -58,3 +58,6 @@ next-env.d.ts
 /build.log
 
 .vercel
+
+# Local link to private notes
+CHEATSHEET.md

@@ -97,12 +97,12 @@ export default async function ReportsHome(props: { searchParams: Promise<{ stude
 
           <div className="mt-6 grid grid-cols-2 gap-6 text-sm">
             <div>
-              <div className="font-medium">Class Teacher's Comment</div>
+              <div className="font-medium">Class Teacher&apos;s Comment</div>
               <p className="text-text-muted mt-1">A diligent and consistent performer. Continue to put in this level of effort and you will go far. Well done.</p>
               <div className="mt-4 pt-2 border-t border-border-soft text-xs text-text-muted">Class Teacher signature</div>
             </div>
             <div>
-              <div className="font-medium">Principal's Comment</div>
+              <div className="font-medium">Principal&apos;s Comment</div>
               <p className="text-text-muted mt-1">A pleasing report. Greenfields High wishes you continued success.</p>
               <div className="mt-4 pt-2 border-t border-border-soft text-xs text-text-muted">Principal signature</div>
             </div>
